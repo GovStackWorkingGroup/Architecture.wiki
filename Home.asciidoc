@@ -1,6 +1,6 @@
 Welcome to the Architecture wiki!
 
-# Resources
+## Resources
 
 * [Architecture Blueprint and non-functional requirements](https://docs.google.com/document/d/12b696fHlOAAHygFF5-XxUJkFyFjMIV99VDKZTXnnAkg/edit#)
 
