@@ -12,6 +12,6 @@ https://drive.google.com/drive/u/0/folders/1ty28dtEehRb5IIz59oVd3tuszp-ywgzr[ Ar
 
 https://drive.google.com/drive/folders/1_b48azcT853nXXJwSp94h_JodqnwukLD[ Govstack root drive] containing folders for other team's project documentation
 
-https://github.com/GovStackWorkingGroup/BuildingBlockAPI/projects/1[Cross-workgroup sprint tracker] for tracking progress on the use case sprints
+https://github.com/GovStackWorkingGroup/BuildingBlockAPI/projects/1[ Cross-workgroup sprint tracker] for tracking progress on the use case sprints
 
-https://github.com/orgs/GovStackWorkingGroup/projects/2[Cross-workgroup issue tracker] for tracking issues to be resolved across workgroups
+https://github.com/orgs/GovStackWorkingGroup/projects/2[ Cross-workgroup issue tracker] for tracking issues to be resolved across workgroups
