@@ -1,4 +1,4 @@
-## Resources
+## External Resources
 
 * https://docs.google.com/document/d/12b696fHlOAAHygFF5-XxUJkFyFjMIV99VDKZTXnnAkg/edit#[Architecture Blueprint and non-functional requirements]
 
@@ -7,3 +7,9 @@
 * https://docs.google.com/document/d/1l-AFTtwBY3RpnlcCiUi3ifBVUNMI1AiM/edit?pli=1[Building block definition template]
 
 * https://docs.google.com/document/d/1DRjpuyINjf6YVBRrEh9Q6VdB0zVzq1aqGQOukpktWZ8/edit#[Logical process blueprint]
+
+* https://drive.google.com/drive/u/0/folders/1ty28dtEehRb5IIz59oVd3tuszp-ywgzr[Google drive with meeting minutes, references and other documents]
+
+* https://drive.google.com/drive/folders/1_b48azcT853nXXJwSp94h_JodqnwukLD[Govstack root google drive containing folders for some team's project documentation]
+
+* https://teams.microsoft.com/_#/files/General?threadId=19%3A768ab712becd4f2487bec2ec33681557%40thread.tacv2&ctx=channel&context=WORKING%2520GROUPS&rootfolder=%252Fsites%252FICTBuildingBlocks-CommondigitalSDGplatformwithguests%252FFreigegebene%2520Dokumente%252FGeneral%252FWORKING%2520GROUPS[GovStack root Teams folder containing folders for all team's project documentation. Each workgroups must _at least_ links to their working group folders from here]
