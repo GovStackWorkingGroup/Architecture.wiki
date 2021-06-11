@@ -4,8 +4,8 @@ Welcome to the Architecture wiki!
 
 * https://docs.google.com/document/d/12b696fHlOAAHygFF5-XxUJkFyFjMIV99VDKZTXnnAkg/edit#[Architecture Blueprint and non-functional requirements]
 
-* [Working group cookbook](https://docs.google.com/document/d/1ebDJ0nkMMwwWX6FHxGM6MLWL63haF4eYJO64fEFnFOc/edit#)
+* https://docs.google.com/document/d/1ebDJ0nkMMwwWX6FHxGM6MLWL63haF4eYJO64fEFnFOc/edit#[Working group cookbook]
 
-* [Building block definition template](https://docs.google.com/document/d/1l-AFTtwBY3RpnlcCiUi3ifBVUNMI1AiM/edit?pli=1)
+* https://docs.google.com/document/d/1l-AFTtwBY3RpnlcCiUi3ifBVUNMI1AiM/edit?pli=1[Building block definition template]
 
-* [Logical process blueprint](https://docs.google.com/document/d/1DRjpuyINjf6YVBRrEh9Q6VdB0zVzq1aqGQOukpktWZ8/edit#)
+* https://docs.google.com/document/d/1DRjpuyINjf6YVBRrEh9Q6VdB0zVzq1aqGQOukpktWZ8/edit#[Logical process blueprint]
